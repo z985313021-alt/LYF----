@@ -69,3 +69,4 @@ C:\Users\Administrator\Desktop\LYF地图操作\23110908016王亮\WindowsFormsMap
 C:\Users\Administrator\Desktop\LYF地图操作\23110908016王亮\WindowsFormsMap1\obj\Debug\WindowsFormsMap1.csproj.CopyComplete
 C:\Users\Administrator\Desktop\LYF地图操作\23110908016王亮\WindowsFormsMap1\obj\Debug\WindowsFormsMap1.exe
 C:\Users\Administrator\Desktop\LYF地图操作\23110908016王亮\WindowsFormsMap1\obj\Debug\WindowsFormsMap1.pdb
+C:\Users\Administrator\Desktop\LYF地图操作\23110908016王亮\WindowsFormsMap1\obj\Debug\WindowsFormsMap1.csproj.AssemblyReference.cache

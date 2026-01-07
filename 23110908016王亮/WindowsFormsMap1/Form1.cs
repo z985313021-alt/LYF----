@@ -37,6 +37,13 @@ namespace WindowsFormsMap1
 
             // 2. 初始化助手
             _ui = new UIHelper(this, axMapControl2, menuStrip1);
+
+            // [Member A] Integration: Call Module Inits
+          //  InitDataModule();       // Member D
+            InitDashboardModule();  // Member B
+            InitToolsModule();      // Member C
+            InitVisualModule();     // Member E
+
             // 不再手动生成运行时 UI，回归设计器
 
 

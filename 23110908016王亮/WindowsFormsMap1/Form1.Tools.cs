@@ -13,6 +13,12 @@ namespace WindowsFormsMap1
     /// </summary>
     public partial class Form1
     {
+        // [Member C] Added: Standard Init Method
+        public void InitToolsModule()
+        {
+            // 初始化工具箱相关设定（如有）
+        }
+
         // ================= 数据加载逻辑 =================
 
         private void 加载地图文档ToolStripMenuItem_Click(object sender, EventArgs e)

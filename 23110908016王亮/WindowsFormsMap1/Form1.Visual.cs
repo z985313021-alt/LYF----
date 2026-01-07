@@ -14,6 +14,15 @@ namespace WindowsFormsMap1
     /// </summary>
     public partial class Form1
     {
+        // [Member E] Added: Standard Init Method
+        public void InitVisualModule()
+        {
+            if (axMapControlVisual != null)
+            {
+                // 确保初始状态正确
+            }
+        }
+
         private void TabControl1_SelectedIndexChanged(object sender, EventArgs e)
         {
             TabPage selectedTab = tabControl1.SelectedTab;
@@ -40,8 +49,8 @@ namespace WindowsFormsMap1
             try
             {
                 axMapControlVisual.ClearLayers();
-                // [修复] 必须正向遍历添加图层，否则底图会覆盖在上层
-                for (int i = 0; i < axMapControl2.LayerCount; i++)
+                // [修复] 必须反向遍历添加图层(从底层到顶层)，因为 AddLayer 默认添加到顶部
+                for (int i = axMapControl2.LayerCount - 1; i >= 0; i--)
                 {
                     axMapControlVisual.AddLayer(axMapControl2.get_Layer(i));
                 }

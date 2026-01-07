@@ -10,6 +10,12 @@ namespace WindowsFormsMap1
     /// </summary>
     public partial class Form1
     {
+        // [Member B] Added: Standard Init Method
+        public void InitDashboardModule()
+        {
+            // 初始化数据看板逻辑
+        }
+
         // ================= 编辑功能触发 =================
 
         public void ItemStartEdit_Click(object sender, EventArgs e)
